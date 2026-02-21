@@ -1,25 +1,58 @@
 <!DOCTYPE html>
-<html>
-        <head>
-                <title> Todo list</title>
-                <link rel="stylesheet" href="./src/style.css">
-        </head>
-        <body>
-                        <p>Todo list </p>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
 
-                      <div class="todoinputgrid">
-                                <input class="js-input name-inpute" placeholder="todo Name">
+<body>
 
-                                <input type="date" class="js-date date-inpute">
+  <main class="container">
 
-                                <button  class="abtt js-add"
-                                > add</button>
-                        </div>
+    <!-- HEADER -->
+    <header class="header">
+      <h1>📝 Todo List</h1>
+      <p class="subtitle">Stay organized. Stay productive.</p>
+    </header>
 
-                        <div class="js-div divg"></div>
+    <!-- INPUT SECTION -->
+    <section class="input-section">
+      <input 
+        class="js-input task-input"
+        type="text"
+        placeholder="Enter a task..."
+      >
 
-                                <p class="js-one"> </p>
-        </body> 
+      <input 
+        type="date"
+        class="js-date date-input"
+      >
 
-            <script src="./src/main.js"> </script>
-</html> 
+      <button class="btn-add js-add">
+        Add Task
+      </button>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="filters">
+      <button class="filter active">All</button>
+      <button class="filter">Active</button>
+      <button class="filter">Done</button>
+    </section>
+
+    <!-- TASK LIST -->
+    <section class="task-list js-div"></section>
+
+    <!-- FOOTER INFO -->
+    <footer class="footer">
+      <p class="js-one task-count"></p>
+    </footer>
+
+  </main>
+
+  <script src="./src/main.js"></script>
+
+</body>
+</html>
